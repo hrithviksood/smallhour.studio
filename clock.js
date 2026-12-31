@@ -26,10 +26,17 @@
   let override = null;
   const toggle = $("sky-toggle");
 
+  const tints = document.querySelectorAll('meta[name="theme-color"]');
+  let shown = null;
   const setSky = (h) => {
     const natural = (h >= 21 || h < 6) ? "night" : "day";
     const sky = override || natural;
-    root.dataset.sky = sky;
+    if (sky !== shown) {
+      shown = sky;
+      root.dataset.sky = sky;
+      /* The browser's own bar follows the page's sky, not the device's light or dark setting. */
+      tints.forEach((m) => m.setAttribute("content", sky === "night" ? "#0f1221" : "#f6f5f1"));
+    }
     if (toggle) toggle.textContent = sky === "night" ? "View by day" : "View at night";
   };
 

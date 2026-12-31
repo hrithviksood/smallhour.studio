@@ -17,6 +17,7 @@
   --ink: #17171c;
   --soft: #575763;
   --faint: #8b8b95;
+  --quiet: #676771;
   --line: rgba(23, 23, 28, 0.13);
   --accent: #3346c8;
   --wash: #e8eaf7;
@@ -29,6 +30,7 @@
   --ink: #ebe8df;
   --soft: #a6a8b9;
   --faint: #767a91;
+  --quiet: #767a91;
   --line: rgba(235, 232, 223, 0.14);
   --accent: #a3b2ff;
   --wash: #161b33;
@@ -54,6 +56,10 @@ a:hover { color: var(--accent); }
 .now-making a:hover, .more a:hover, .hello a:hover, #sky-toggle:hover, .mast nav a:hover,
 .now-making a:focus-visible, .more a:focus-visible, .hello a:focus-visible, #sky-toggle:focus-visible, .mast nav a:focus-visible { background-size: 100% 1.5px, 100% 1.5px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+main:focus { outline: none; }
+/* Skip link: out of sight until a keyboard reaches it */
+.skip { position: absolute; z-index: 30; left: var(--gut); top: 12px; padding: 10px 16px; border-radius: 6px; background: var(--bg); color: var(--ink); font-size: 15px; text-decoration: none; box-shadow: 0 0 0 1px var(--line); transform: translateY(-160%); }
+.skip:focus { transform: none; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 380; margin: 0; letter-spacing: -0.015em; }
 p { margin: 0; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gut); }
@@ -155,9 +161,9 @@ p { margin: 0; }
 .foot { background: var(--foot); border-top: 1px solid var(--line); padding: 30px 0 34px; font-size: 13px; line-height: 1.55; color: var(--soft); transition: background-color .6s ease; }
 .foot-top { display: flex; align-items: baseline; gap: 6px 18px; flex-wrap: wrap; }
 .foot-name { font-family: var(--serif); font-style: italic; font-size: 19px; line-height: 1; color: var(--ink); }
-.foot-copy { margin-left: auto; color: var(--faint); }
+.foot-copy { margin-left: auto; color: var(--quiet); }
 .foot-notes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px clamp(24px, 5vw, 72px); margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
-.foot-fine { color: var(--faint); }
+.foot-fine { color: var(--quiet); }
 #sky-toggle { font: inherit; font-size: 13px; color: var(--ink); background-color: transparent; border: 0; padding: 0; margin-left: 2px; cursor: pointer; min-height: 28px; background-position: 0 calc(50% + 0.8em), 0 calc(50% + 0.8em); }
 
 /* Phones and narrow panes */
