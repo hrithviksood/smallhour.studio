@@ -2,6 +2,8 @@
 
 The website for small hour, a one-person software studio in Sydney.
 
+Live at https://smallhour.studio/.
+
 Plain HTML, CSS and a little JavaScript. No build step, no dependencies. Served by GitHub Pages from `main`.
 
 - `index.html` is the page.
