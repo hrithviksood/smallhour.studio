@@ -127,11 +127,10 @@ p { margin: 0; }
 
 /* Things I hold to */
 .hold { padding: clamp(40px, 6vw, 72px) 0 clamp(64px, 9vw, 112px); }
-.hold dl { margin: 36px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
-.hold dl div { padding: 28px 32px 30px 0; border-bottom: 1px solid var(--line); }
-.hold dl div:nth-child(even) { padding-left: 32px; padding-right: 0; border-left: 1px solid var(--line); }
+.hold dl { margin: 36px 0 0; border-top: 1px solid var(--line); }
+.hold dl div { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 8px clamp(16px, 6vw, 88px); align-items: baseline; padding: 24px 0 26px; border-bottom: 1px solid var(--line); }
 .hold dt { font-family: var(--serif); font-style: italic; font-size: 24px; line-height: 1.2; }
-.hold dd { margin: 10px 0 0; color: var(--soft); max-width: 28em; }
+.hold dd { margin: 0; color: var(--soft); max-width: 34em; }
 
 /* Say hello */
 .hello { border-top: 1px solid var(--line); padding: clamp(56px, 8vw, 96px) 0; }
@@ -155,8 +154,7 @@ p { margin: 0; }
   .clock { max-width: 300px; }
   .app-art { order: -1; }
   .app-art svg { max-width: 360px; }
-  .hold dl { grid-template-columns: minmax(0, 1fr); }
-  .hold dl div, .hold dl div:nth-child(even) { padding: 24px 0; border-left: 0; }
+  .hold dl div { grid-template-columns: minmax(0, 1fr); padding: 20px 0 22px; }
 }
 @media (max-width: 520px) {
   .mast nav { gap: 16px; font-size: 14px; }
