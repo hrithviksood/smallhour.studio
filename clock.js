@@ -17,10 +17,10 @@
   };
 
   const notes = [
-    [0, 1, "Within the studio's working hours."],
+    [0, 1, "Within the studio’s working hours."],
     [1, 5, "The small hours."],
-    [5, 22, "The studio's hours begin at 10 tonight."],
-    [22, 24, "Within the studio's working hours."]
+    [5, 22, "The studio’s hours begin at 10 tonight."],
+    [22, 24, "Within the studio’s working hours."]
   ];
 
   let override = null;
