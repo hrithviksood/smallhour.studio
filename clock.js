@@ -17,12 +17,10 @@
   };
 
   const notes = [
-    [0, 1, "These are the quiet hours. A lot of this gets made now."],
-    [1, 5, "The small hours. Even the studio is asleep."],
-    [5, 12, "Morning. The making happens tonight."],
-    [12, 18, "Afternoon. The quiet hours start at 10 tonight."],
-    [18, 22, "Evening. The quiet hours start at 10."],
-    [22, 24, "These are the quiet hours. A lot of this gets made now."]
+    [0, 1, "Within the studio's working hours."],
+    [1, 5, "The small hours."],
+    [5, 22, "The studio's hours begin at 10 tonight."],
+    [22, 24, "Within the studio's working hours."]
   ];
 
   let override = null;
@@ -32,9 +30,7 @@
     const natural = (h >= 21 || h < 6) ? "night" : "day";
     const sky = override || natural;
     root.dataset.sky = sky;
-    if (toggle) toggle.textContent = sky === "night"
-      ? (natural === "night" ? "See it in daylight" : "Back to daylight")
-      : (natural === "day" ? "See it after dark" : "Back to the dark");
+    if (toggle) toggle.textContent = sky === "night" ? "View by day" : "View at night";
   };
 
   if (toggle) toggle.addEventListener("click", () => {
