@@ -91,7 +91,8 @@ p { margin: 0; }
 .work-head p { color: var(--soft); font-size: 15px; }
 .app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: center; padding-top: 44px; }
 .app-id { display: flex; align-items: center; gap: 18px; }
-.app-id img { width: 64px; height: 64px; flex: none; aspect-ratio: 1; object-fit: cover; border-radius: 15px; }
+.app-tile { width: 64px; height: 64px; flex: none; border-radius: 15px; background: var(--wash); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 18%, transparent); transition: background-color .6s ease; }
+.app-tile img { width: 64px; height: 64px; display: block; }
 .app h3 { font-size: 30px; line-height: 1.1; }
 .status { margin-top: 6px; font-size: 14px; color: var(--soft); display: flex; align-items: flex-start; gap: 8px; }
 .dot { width: 8px; height: 8px; margin-top: 0.55em; border-radius: 50%; background: var(--accent); flex: none; animation: breathe 3.2s ease-in-out infinite; }
