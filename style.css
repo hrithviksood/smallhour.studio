@@ -63,7 +63,7 @@ p { margin: 0; }
 .open h1 { font-size: clamp(40px, 5.6vw, 72px); line-height: 1.03; font-weight: 340; max-width: 13ch; font-variation-settings: "opsz" 144; }
 .lede { margin-top: 28px; font-size: clamp(18px, 1.6vw, 20px); line-height: 1.6; color: var(--soft); max-width: 32em; }
 .name { font-family: var(--serif); font-style: italic; color: var(--ink); font-size: 1.12em; }
-.now-making { margin-top: 28px; font-size: 15px; color: var(--soft); display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.now-making { margin-top: 28px; font-size: 15px; color: var(--soft); }
 .now-making a { color: var(--ink); font-weight: 500; }
 
 /* The clock */
