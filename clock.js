@@ -17,10 +17,12 @@
   };
 
   const notes = [
-    [0, 5, "These are the small hours. A lot of this gets made now."],
-    [5, 12, "Morning. The small hours have been and gone."],
-    [12, 18, "Afternoon. The small hours are a while off yet."],
-    [18, 24, "Evening. The small hours are on their way."]
+    [0, 1, "These are the quiet hours. A lot of this gets made now."],
+    [1, 5, "The small hours. Even the studio is asleep."],
+    [5, 12, "Morning. The making happens tonight."],
+    [12, 18, "Afternoon. The quiet hours start at 10 tonight."],
+    [18, 22, "Evening. The quiet hours start at 10."],
+    [22, 24, "These are the quiet hours. A lot of this gets made now."]
   ];
 
   let override = null;
