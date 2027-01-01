@@ -125,21 +125,19 @@ p { margin: 0; }
 .app-art { margin: 0; }
 .app-art svg { width: 100%; height: auto; max-width: 480px; margin-inline: auto; }
 .app-art .draw { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.app-art .thinline { stroke-width: 1.3; }
-.app-art .draw .on { stroke: var(--accent); }
 .app-art .bar { fill: var(--ink); opacity: .8; }
 .app-art .bar2 { fill: var(--soft); opacity: .6; }
 .app-art .solid { fill: var(--accent); opacity: .7; }
-.app-art .trk { fill: none; stroke: var(--line); stroke-width: 2; }
-.app-art .arcacc2 { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; }
-.app-art .arcdim { fill: none; stroke: var(--soft); opacity: .5; stroke-width: 2; stroke-linecap: round; }
-.app-art .cardon { fill: none; stroke: var(--accent); stroke-width: 1.3; opacity: .9; }
-.app-art .card { fill: none; stroke: var(--soft); stroke-width: 1; opacity: .55; }
-.app-art .pillon { fill: none; stroke: var(--accent); stroke-width: 1; }
+.app-art .trk { fill: none; stroke: var(--line); stroke-width: 3.5; }
+.app-art .arcacc2 { fill: none; stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; }
+.app-art .arcdim { fill: none; stroke: var(--soft); opacity: .5; stroke-width: 3.5; stroke-linecap: round; }
+.app-art .cardon { fill: none; stroke: var(--accent); stroke-width: 1.6; opacity: .9; }
+.app-art .card { fill: none; stroke: var(--soft); stroke-width: 1.3; opacity: .55; }
+.app-art .pillon { fill: none; stroke: var(--accent); stroke-width: 1.4; }
+.app-art .pilld { fill: var(--soft); opacity: .7; }
 .app-art .pillond { fill: var(--accent); }
 .app-art .tilebg { fill: var(--line); }
 .app-art .chipon { fill: var(--accent); opacity: .55; }
-.app-art .sep { stroke: var(--line); stroke-width: 1; }
 .app-art .path { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 2 9; stroke-linecap: round; animation: drift 2.4s linear infinite; }
 @keyframes drift { to { stroke-dashoffset: -22; } }
 /* Zenith follows the PixSync entry; it reads as earlier through its status and the absence of art and a link */
