@@ -123,7 +123,7 @@ p { margin: 0; }
 .more { margin-top: 26px !important; font-weight: 500; }
 .more a::after { content: " \2192"; }
 .app-art { margin: 0; }
-.app-art svg { display: block; width: 100%; height: auto; max-width: 260px; margin-inline: auto; }
+.app-art svg { display: block; width: 100%; height: auto; max-width: 480px; margin-inline: auto; }
 .app-art .draw { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .app-art .bar { fill: var(--ink); opacity: .8; }
 .app-art .bar2 { fill: var(--soft); opacity: .6; }
@@ -188,7 +188,7 @@ p { margin: 0; }
   .app-words > * { order: 1; }
   .app-art { order: 2; margin-top: 28px; }
   .app-words > .more { order: 3; }
-  .app-art svg { max-width: 220px; }
+  .app-art svg { max-width: 360px; }
   .hold dl div { grid-template-columns: minmax(0, 1fr); padding: 20px 0 22px; }
   .hold dt, .hello p { margin-top: 0; }
 }
