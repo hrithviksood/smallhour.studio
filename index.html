@@ -3,19 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>small hour</title>
-<meta name="description" content="small hour is the independent studio of Hrithvik Sood, a software engineer based in Sydney. It designs and builds its own products, including PixSync: Camera Companion.">
+<title>small hour · Independent design and engineering studio, Sydney</title>
+<meta name="description" content="small hour is the independent studio of Hrithvik Sood in Sydney. It designs and builds its own apps and hardware, including PixSync: Camera Companion.">
 <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1221" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="small hour">
 <meta property="og:description" content="Careful products, made by one person.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="small hour">
+<meta property="og:locale" content="en_AU">
 <meta property="og:url" content="https://smallhour.studio/">
 <meta property="og:image" content="https://smallhour.studio/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="small hour. Careful products, made by one person.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="small hour">
+<meta name="twitter:description" content="Careful products, made by one person.">
+<meta name="twitter:image" content="https://smallhour.studio/assets/og-image.png">
+<meta name="twitter:image:alt" content="small hour. Careful products, made by one person.">
+<meta name="author" content="Hrithvik Sood">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://smallhour.studio/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -24,7 +32,7 @@
 <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20270101g">
+<link rel="stylesheet" href="style.css?v=20270101h">
 <script>
 /* Set the sky before first paint, so the page never flashes the wrong colour. */
 (function () {
@@ -33,6 +41,42 @@
     document.documentElement.dataset.sky = (h >= 21 || h < 6) ? "night" : "day";
   } catch (e) {}
 })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://smallhour.studio/#studio",
+      "name": "small hour",
+      "url": "https://smallhour.studio/",
+      "logo": "https://smallhour.studio/assets/icon-512.png",
+      "image": "https://smallhour.studio/assets/og-image.png",
+      "description": "An independent design and engineering studio, based in Sydney.",
+      "email": "hello@smallhour.studio",
+      "foundingDate": "2026",
+      "address": { "@type": "PostalAddress", "addressLocality": "Sydney", "addressRegion": "NSW", "addressCountry": "AU" },
+      "founder": { "@type": "Person", "name": "Hrithvik Sood", "jobTitle": "Software engineer" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://smallhour.studio/#site",
+      "url": "https://smallhour.studio/",
+      "name": "small hour",
+      "inLanguage": "en-AU",
+      "publisher": { "@id": "https://smallhour.studio/#studio" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PixSync: Camera Companion",
+      "url": "https://pixsync.app/",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS",
+      "author": { "@id": "https://smallhour.studio/#studio" }
+    }
+  ]
+}
 </script>
 </head>
 <body>
@@ -183,7 +227,7 @@
   </div>
 </footer>
 
-<script src="clock.js?v=20270101g" defer></script>
+<script src="clock.js?v=20270101h" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "857265ea8f634879b9e8ae21c43103b9"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
