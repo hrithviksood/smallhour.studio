@@ -184,13 +184,13 @@ p { margin: 0; }
   .foot-copy { margin-left: 0; flex-basis: 100%; }
   .open .wrap, .app, .about .wrap, .hello .wrap, .foot-notes { grid-template-columns: minmax(0, 1fr); }
   .clock { max-width: 300px; }
-  /* On phones the drawing sits under the product's title */
+  /* On phones the drawing closes the entry: after the text, before the link */
   .app { display: flex; flex-direction: column; gap: 0; }
   .app-words { display: contents; }
-  .app-words > * { order: 3; }
-  .app-words > .app-id { order: 1; }
-  .app-art { order: 2; margin-top: 24px; }
-  .app-art svg { max-width: 360px; }
+  .app-words > * { order: 1; }
+  .app-art { order: 2; margin-top: 28px; }
+  .app-words > .more { order: 3; }
+  .app-art svg { max-width: 320px; }
   .hold dl div { grid-template-columns: minmax(0, 1fr); padding: 20px 0 22px; }
   .hold dt, .hello p { margin-top: 0; }
 }
