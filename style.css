@@ -122,8 +122,11 @@ p { margin: 0; }
 .app-words .pitch + p { margin-top: 0; }
 .more { margin-top: 26px !important; font-weight: 500; }
 .more a::after { content: " \2192"; }
-/* PixSync drawing uses PixSync's own orange, not the studio accent */
-.app-art { margin: 0; --pixsync: #e8801c; }
+/* The PixSync entry speaks in PixSync's own orange, not the studio blue: drawing, status dot and link.
+   A deeper orange by day keeps the lines clear on the pale band. */
+.app-pixsync { --pixsync: #c9650b; --accent: var(--pixsync); }
+:root[data-sky="night"] .app-pixsync { --pixsync: #e8801c; }
+.app-art { margin: 0; }
 .app-art svg { display: block; width: 100%; height: auto; max-width: 480px; margin-inline: auto; }
 .app-art .draw { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .app-art .bar { fill: var(--ink); opacity: .8; }
