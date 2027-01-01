@@ -151,6 +151,16 @@ p { margin: 0; }
 .app-art .tilebg { fill: var(--line); }
 .app-art .chipon { fill: var(--pixsync); opacity: .9; }
 .app-art .path { fill: none; stroke: var(--pixsync); stroke-width: 2; stroke-dasharray: 2 9; stroke-linecap: round; animation: drift 2.4s linear infinite; }
+/* Zenith drawing, in the studio blue */
+.app-art .z-draw { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.app-art .z-thin { stroke-width: 1.2; stroke: var(--soft); }
+.app-art .z-cable { stroke: var(--soft); stroke-width: 1.6; }
+.app-art .z-key { fill: none; stroke: var(--soft); stroke-width: 1.2; opacity: .8; }
+.app-art .z-screen { fill: var(--line); }
+.app-art .z-screen.on { fill: var(--accent); opacity: .8; }
+.app-art .z-bar-on { fill: var(--accent); opacity: .85; }
+.app-art .z-label { fill: var(--soft); opacity: .55; }
+.app-art .z-panel { fill: var(--line); opacity: .6; }
 @keyframes drift { to { stroke-dashoffset: -22; } }
 /* Zenith follows the PixSync entry; it reads as earlier through its status and the absence of art and a link */
 .app-next { margin-top: 64px; padding-top: 44px; border-top: 1px solid var(--line); align-items: start; }
