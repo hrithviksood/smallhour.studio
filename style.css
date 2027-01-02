@@ -169,6 +169,13 @@ p { margin: 0; }
 .app-art .z-bar-on { fill: var(--accent); opacity: .85; }
 .app-art .z-label { fill: var(--soft); opacity: .55; }
 .app-art .z-panel { fill: var(--line); opacity: .6; }
+/* PixSync drawing, sketched like Zenith with the PixSync orange as its accent */
+.app-art .p-ink { fill: var(--ink); opacity: .7; }
+.app-art .p-card-on { fill: none; stroke: var(--accent); stroke-width: 1.2; opacity: .85; }
+.app-art .p-arc { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; }
+.app-art .p-arc.p-soft { stroke: var(--soft); }
+.app-art .p-dots { fill: none; stroke: var(--soft); stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 0 5; }
+.app-art .p-hub { fill: var(--accent); }
 @keyframes drift { to { stroke-dashoffset: -22; } }
 /* Zenith follows the PixSync entry; it reads as earlier through its status and the absence of art and a link */
 .app-next { margin-top: 64px; padding-top: 44px; border-top: 1px solid var(--line); align-items: start; }
