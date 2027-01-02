@@ -56,6 +56,14 @@ a:hover { color: var(--accent); }
 .now-making a:hover, .more a:hover, .hello a:hover, #sky-toggle:hover, .mast nav a:hover,
 .now-making a:focus-visible, .more a:focus-visible, .hello a:focus-visible, #sky-toggle:focus-visible, .mast nav a:focus-visible { background-size: 100% 1.5px, 100% 1.5px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+/* The founder's name links to his profile: a faint resting line in the text colour that draws in full on hover. */
+a.person {
+  text-decoration: none; background-repeat: no-repeat; background-position: 0 100%, 0 100%;
+  background-image: linear-gradient(currentColor, currentColor), linear-gradient(var(--line), var(--line));
+  background-size: 0% 1px, 100% 1px; padding-bottom: 2px; transition: background-size .25s ease-out;
+}
+a.person:hover { color: inherit; }
+a.person:hover, a.person:focus-visible { background-size: 100% 1px, 100% 1px; }
 main:focus { outline: none; }
 /* Skip link: out of sight until a keyboard reaches it */
 .skip { position: absolute; z-index: 30; left: var(--gut); top: 12px; padding: 10px 16px; border-radius: 6px; background: var(--bg); color: var(--ink); font-size: 15px; text-decoration: none; box-shadow: 0 0 0 1px var(--line); transform: translateY(-160%); }
