@@ -64,3 +64,41 @@
   tick();
   setInterval(tick, still ? 30000 : 1000);
 }
+
+/* The PixSync drawing: one dot at a time travels from a camera to the phone, only while on screen. */
+(function () {
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var dot = document.querySelector(".p-pulses circle");
+  var hub = document.querySelector(".p-hub");
+  var paths = ["px-r1", "px-r2", "px-r3"].map(function (id) { return document.getElementById(id); });
+  if (!dot || !hub || paths.some(function (p) { return !p || !p.getPointAtLength; })) return;
+  var svg = dot.ownerSVGElement, visible = false, frame = 0, start = 0, index = 0;
+  var TRAVEL = 2600, PULSE = 900, REST = 1400, CYCLE = TRAVEL + REST;
+  function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+  function tick(now) {
+    if (!visible) { frame = 0; return; }
+    if (!start) start = now;
+    var t = now - start;
+    if (t >= CYCLE) { start = now; t = 0; index = (index + 1) % paths.length; }
+    var path = paths[index];
+    if (t < TRAVEL) {
+      var k = t / TRAVEL, p = path.getPointAtLength(path.getTotalLength() * ease(k));
+      dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y);
+      dot.setAttribute("opacity", k < 0.12 ? k / 0.12 : k > 0.88 ? (1 - k) / 0.12 : 1);
+    } else {
+      dot.setAttribute("opacity", 0);
+    }
+    var h = t - TRAVEL;
+    hub.setAttribute("r", h >= 0 && h < PULSE ? 3 + 1.4 * Math.sin(Math.PI * h / PULSE) : 3);
+    frame = requestAnimationFrame(tick);
+  }
+  function run(on) {
+    visible = on;
+    if (on && !frame) { start = 0; frame = requestAnimationFrame(tick); }
+  }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) { run(entries[0].isIntersecting); }).observe(svg);
+  } else {
+    run(true);
+  }
+})();

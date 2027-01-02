@@ -176,6 +176,8 @@ p { margin: 0; }
 .app-art .p-arc.p-soft { stroke: var(--soft); }
 .app-art .p-dots { fill: none; stroke: var(--soft); stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 0 5; }
 .app-art .p-hub { fill: var(--accent); }
+.app-art .p-pulses circle { fill: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .app-art .p-pulses { display: none; } }
 @keyframes drift { to { stroke-dashoffset: -22; } }
 /* Zenith follows the PixSync entry; it reads as earlier through its status and the absence of art and a link */
 .app-next { margin-top: 64px; padding-top: 44px; border-top: 1px solid var(--line); align-items: start; }
